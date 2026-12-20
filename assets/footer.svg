@@ -7,7 +7,7 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="80" rx="12" fill="url(#fbg)"/>
-  <text x="600" y="46" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">
+  <text x="600" y="46" text-anchor="middle" fill="#E2E8F0" font-family="'Poppins', 'Urbanist', 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="600">
     Built with TypeScript, Caffeine &amp; Zero-Dependency Tooling  •  github.com/kowshik3383
   </text>
 </svg>
