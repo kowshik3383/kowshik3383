@@ -1,14 +1,9 @@
 <div align="center">
 
-<!-- Hero Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=180&section=header&text=Kowshik%20Valipireddy&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20%26%20Systems%20Engineer%20%E2%80%A2%20AI%20%26%20MCP%20Tooling&descAlignY=62&descSize=16" alt="Kowshik Valipireddy Banner" />
+<!-- Local Hero Banner (100% reliable, never rate-limited) -->
+<img width="100%" src="./assets/hero.svg" alt="Kowshik Valipireddy - Full-Stack & Systems Engineer" />
 
-<!-- Animated Subtitle -->
-<a href="https://kowshik-valipireddy.pages.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=TypeScript+Monorepos+%E2%80%A2+Next.js+%E2%80%A2+NestJS+%E2%80%A2+Expo;Building+adb-agent-kit+%26+mcpdx+on+npm;Zero-Dependency+AI+Agents+%26+Production+Systems" alt="Typing SVG" />
-</a>
-
-<br />
+<br /><br />
 
 <!-- Navigation Bar (Web-Style Pills) -->
 <a href="https://kowshik-valipireddy.pages.dev"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -31,14 +26,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>$\color{#60A5FA}{\text{Web \& Mobile}}$</h3>
+      <h3>$\color{#60A5FA}{\text{Web + Mobile}}$</h3>
       <ul>
         <li><b>Web:</b> React, Next.js, TypeScript, state &amp; performance optimization</li>
         <li><b>Mobile:</b> React Native, Expo, native gestures, Play Store &amp; App Store releases</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>$\color{#34D399}{\text{Backend \& AI Tooling}}$</h3>
+      <h3>$\color{#34D399}{\text{Backend + AI Tooling}}$</h3>
       <ul>
         <li><b>Backend:</b> Node.js, NestJS, PostgreSQL, Prisma, Redis, WebSockets, RBAC</li>
         <li><b>AI &amp; Agents:</b> MCP servers, raw ADB/UiAutomator automation, AST linters</li>
@@ -110,7 +105,7 @@
 
 ---
 
-## $\color{#F472B6}{\text{04. Tech Stack \& GitHub Stats}}$
+## $\color{#F472B6}{\text{04. Tech Stack}}$
 
 <div align="center">
 
@@ -118,11 +113,6 @@
 
 <br /><br />
 
-<p>
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=kowshik3383&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kowshik3383&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=100&section=footer" alt="Footer Wave" />
+<img width="100%" src="./assets/footer.svg" alt="Footer" />
 
 </div>
