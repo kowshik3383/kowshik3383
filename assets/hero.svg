@@ -1,0 +1,60 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111C38"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 40) rotate(25) scale(360 180)">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 200) rotate(-15) scale(380 180)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="240" rx="16" fill="url(#glow1)"/>
+  <rect width="1200" height="240" rx="16" fill="url(#glow2)"/>
+  <rect x="0" y="236" width="1200" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="600" y="96" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">
+    Kowshik Valipireddy
+  </text>
+
+  <text x="600" y="136" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="500">
+    Full-Stack &amp; Systems Engineer  •  AI Agents &amp; MCP Tooling
+  </text>
+
+  <!-- Pill Badges -->
+  <g transform="translate(306, 162)">
+    <rect x="0" y="0" width="102" height="30" rx="15" fill="#0EA5E9" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="51" y="20" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="13" font-weight="600">TypeScript</text>
+
+    <rect x="114" y="0" width="84" height="30" rx="15" fill="#8B5CF6" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.4"/>
+    <text x="156" y="20" text-anchor="middle" fill="#C4B5FD" font-family="monospace" font-size="13" font-weight="600">Next.js</text>
+
+    <rect x="210" y="0" width="82" height="30" rx="15" fill="#F43F5E" fill-opacity="0.14" stroke="#FB7185" stroke-opacity="0.4"/>
+    <text x="251" y="20" text-anchor="middle" fill="#FDA4AF" font-family="monospace" font-size="13" font-weight="600">NestJS</text>
+
+    <rect x="304" y="0" width="70" height="30" rx="15" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.4"/>
+    <text x="339" y="20" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="13" font-weight="600">Expo</text>
+
+    <rect x="386" y="0" width="96" height="30" rx="15" fill="#F59E0B" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.4"/>
+    <text x="434" y="20" text-anchor="middle" fill="#FDE68A" font-family="monospace" font-size="13" font-weight="600">MCP / ADB</text>
+
+    <rect x="494" y="0" width="94" height="30" rx="15" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="541" y="20" text-anchor="middle" fill="#BAE6FD" font-family="monospace" font-size="13" font-weight="600">PostgreSQL</text>
+  </g>
+</svg>
