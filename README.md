@@ -11,11 +11,7 @@
 - **Backend:** Node.js, NestJS, Express, PostgreSQL, Prisma, TypeORM, Redis, BullMQ, WebSockets, RBAC
 - **AI & DevTooling:** MCP servers, AI agents, raw ADB/UiAutomator automation, AST linters
 
-## Production Platforms & Experience
-
-**Semiqolon Studio** *(Multi-Surface Production Systems)*
-- **NagarSeva:** Multi-tenant civic grievance & municipal operations platform serving 2 municipal councils (Urun-Ishwarpur & Ashta) — Next.js 16 admin portal, dual Expo React Native apps (citizen & field-official), Express + Prisma + PostgreSQL + Redis, and automated AAB/APK pipelines.
-- **Anubhuti Platform:** Enterprise-grade operations, devotee portal, financial auditing, and field donation platform — NestJS 12 modular monolith, TypeORM, BullMQ background workers (PDF receipts, SMS/WhatsApp), Next.js 15 surfaces, and Expo mobile.
+## Experience
 
 **Tap Health**
 - Shipped patient-facing features for an app with 100K+ downloads
