@@ -93,15 +93,30 @@
 
 ## $\color{#34D399}{\text{03. Experience}}$
 
-```diff
-+ Tap Health
-  • Shipped patient-facing features for an app with 100K+ downloads
-  • Delivered 30+ landing pages and performance optimizations
-
-+ ZarvisGenix
-  • Built doctor portals, HR platforms, and admin dashboards
-  • Built AI speech-to-text pipelines
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://avatars.githubusercontent.com/u/168748951?s=64&v=4" width="24" height="24" align="absmiddle" alt="Tap Health" />
+        &nbsp;Tap Health
+      </h3>
+      <ul>
+        <li>Shipped patient-facing features for an app with <b>100K+ downloads</b></li>
+        <li>Delivered <b>30+ landing pages</b> and performance optimizations</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://avatars.githubusercontent.com/u/171680112?s=64&v=4" width="24" height="24" align="absmiddle" alt="ZarvisGenix" />
+        &nbsp;ZarvisGenix
+      </h3>
+      <ul>
+        <li>Built doctor portals, HR platforms, and admin dashboards</li>
+        <li>Built AI speech-to-text pipelines</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
