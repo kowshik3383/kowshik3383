@@ -1,19 +1,21 @@
 # Hi, I'm Kowshik Valipireddy 👋
 
-**Full Stack & Mobile Engineer** working with React, Next.js, Node.js and AI.
-
-I build web and mobile apps, backend services and AI tooling. I care about systems that are fast, deterministic and scalable, and I automate whatever I can.
+**Full-Stack & Systems Engineer** shipping production TypeScript monorepos across NestJS/Express, Next.js, and React Native (Expo) — and building the open-source AI/MCP & Android QA tooling (`adb-agent-kit`, `mcpdx`) to test and monitor them.
 
 [Portfolio](https://kowshik-valipireddy.pages.dev) · [LinkedIn](https://www.linkedin.com/in/kowshikvalipireddy/) · [Email](mailto:kowshikvalipireddy@gmail.com) · [Dev.to](https://dev.to/k0wsh1k_0x) · [Medium](https://medium.com/@kowshikvalipireddy)
 
 ## What I work on
 
-- **Web:** React, Next.js, TypeScript, performance and state management
-- **Mobile:** React Native, Expo, native gestures, App Store and Play Store releases
-- **Backend:** Node.js, NestJS, PostgreSQL, Prisma, WebSockets, RBAC
-- **AI:** LLMs, MCP, AI agents, voice systems and automation
+- **Web:** React, Next.js (15/16), TypeScript, performance and state management
+- **Mobile:** React Native, Expo (SDK 58), native gestures, automated APK/AAB CI/CD & Play Store releases
+- **Backend:** Node.js, NestJS, Express, PostgreSQL, Prisma, TypeORM, Redis, BullMQ, WebSockets, RBAC
+- **AI & DevTooling:** MCP servers, AI agents, raw ADB/UiAutomator automation, AST linters
 
-## Experience
+## Production Platforms & Experience
+
+**Semiqolon Studio** *(Multi-Surface Production Systems)*
+- **NagarSeva:** Multi-tenant civic grievance & municipal operations platform serving 2 municipal councils (Urun-Ishwarpur & Ashta) — Next.js 16 admin portal, dual Expo React Native apps (citizen & field-official), Express + Prisma + PostgreSQL + Redis, and automated AAB/APK pipelines.
+- **Anubhuti Platform:** Enterprise-grade operations, devotee portal, financial auditing, and field donation platform — NestJS 12 modular monolith, TypeORM, BullMQ background workers (PDF receipts, SMS/WhatsApp), Next.js 15 surfaces, and Expo mobile.
 
 **Tap Health**
 - Shipped patient-facing features for an app with 100K+ downloads
@@ -23,7 +25,12 @@ I build web and mobile apps, backend services and AI tooling. I care about syste
 - Built doctor portals, HR platforms and admin dashboards
 - Built AI speech-to-text pipelines
 
-## Projects
+## Open-Source Projects
+
+### [adb-agent-kit](https://github.com/kowshik3383/adb-agent-kit)
+Zero-dependency Android UI automation for AI agents and scripts over raw ADB TCP (`5037`) + an 8 KB on-device UiAutomator dex server (**160× faster snapshots**, 15.3 ms vs 2.4 s). Includes persistent shell, self-healing record/replay, MCP server, and JS/TS API.
+
+[![npm downloads](https://img.shields.io/npm/dm/adb-agent-kit?style=flat-square&label=npm%20downloads)](https://www.npmjs.com/package/adb-agent-kit)
 
 ### [mcpdx](https://github.com/kowshik3383/mcpdx)
 Completeness auditor and runtime linter for MCP servers. Detects missing integration wiring, audits schemas and logs, and offers automated AST fixes.
@@ -41,7 +48,7 @@ Voice-first technical interview simulator built on a deterministic FSM, with Web
 
 ## Tech stack
 
-![Tech stack](https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,nestjs,express,reactnative,postgres,prisma,docker,aws,tailwind,git,github,figma&perline=9)
+![Tech stack](https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,nestjs,express,reactnative,postgres,prisma,redis,docker,aws,tailwind,git,github,figma&perline=9)
 
 ## GitHub stats
 
