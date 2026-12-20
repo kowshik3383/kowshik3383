@@ -1,0 +1,13 @@
+<svg width="1200" height="80" viewBox="0 0 1200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="80" rx="12" fill="url(#fbg)"/>
+  <text x="600" y="46" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">
+    Built with TypeScript, Caffeine &amp; Zero-Dependency Tooling  •  github.com/kowshik3383
+  </text>
+</svg>
